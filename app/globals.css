@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-system: system-ui;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: theme("colors.paper");
+  color: theme("colors.ink");
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Calm focus ring — visible but not jarring */
+*:focus-visible {
+  outline: 2px solid theme("colors.calm.600");
+  outline-offset: 2px;
+}
+
+/* Reduce motion for users who ask for it (fatigue: many will) */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Print: outputs should print cleanly as a packet. */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-block {
+    page-break-inside: avoid;
+  }
+  body {
+    background: #fff;
+  }
+}
