@@ -1,4 +1,4 @@
-# ahc-worry-fatigue — v0.1
+# low-energy — v0.1
 
 A pre-visit information-gathering tool for adults whose presenting concern is fatigue.
 It **does not diagnose**. It collects a structured, workup-grade history, administers the
