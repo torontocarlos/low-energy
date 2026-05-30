@@ -7,7 +7,7 @@ export const CONSENT_ACKS = [
   },
   {
     id: "not_emergency",
-    text: "I understand this is not for emergencies. If I have severe or sudden symptoms, I will call 9-1-1 or go to the emergency department.",
+    text: "I understand this is not for emergencies. If I have severe or sudden symptoms, I will call 911 or go to the emergency department.",
   },
   {
     id: "data_local",
