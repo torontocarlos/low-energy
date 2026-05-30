@@ -23,6 +23,12 @@ const config: Config = {
           600: "#3f8585",
           700: "#336b6b",
         },
+        // Canonical AHC accent (clinic-header dot + favicon tile), per the
+        // shared style guide. Text stays AHC teal; only the dot is emerald.
+        emerald: {
+          500: "#10b981",
+          600: "#059669",
+        },
         warn: {
           50: "#fff8ed",
           200: "#fcd9a3",

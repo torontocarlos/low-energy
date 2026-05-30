@@ -17,7 +17,9 @@ export default function Home() {
 
   return (
     <main className="mx-auto max-w-readable px-4 py-12 sm:py-20">
-      <p className="text-sm font-medium text-calm-600">Ajax Harwood Clinic</p>
+      <p className="text-xs font-semibold uppercase tracking-[0.14em] text-calm-600">
+        Energy &amp; Fatigue
+      </p>
       <h1 className="mt-2 text-3xl font-semibold leading-tight text-ink sm:text-4xl">
         Tired all the time?
       </h1>
@@ -75,7 +77,7 @@ export default function Home() {
         <p>
           <span className="font-medium text-ink">This tool does not diagnose anything.</span> It gathers
           and organizes information to prepare for a conversation with a clinician. It is not for
-          emergencies — if you have severe or sudden symptoms, call 9-1-1 or go to the emergency
+          emergencies — if you have severe or sudden symptoms, call 911 or go to the emergency
           department.
         </p>
       </div>

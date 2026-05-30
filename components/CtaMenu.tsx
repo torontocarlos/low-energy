@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { SessionData } from "@/lib/types";
 
 function CtaCard({
@@ -68,10 +69,16 @@ export function CtaMenu({ session }: { session: SessionData }) {
           body="Not a patient of Ajax Harwood Clinic? Bring this summary to your own family doctor."
           action={<span className="text-sm text-faint">Bring the printed summary to your visit</span>}
         />
+        <CtaCard
+          title="Save and continue later"
+          body="Your answers are saved on this device. Close the tab and return anytime — this summary will be here."
+          action={
+            <Link href="/" className={linkClass}>
+              Back to start
+            </Link>
+          }
+        />
       </div>
-      <p className="mt-4 text-center text-xs text-faint">
-        Your answers are saved on this device — you can return to this summary anytime.
-      </p>
     </div>
   );
 }

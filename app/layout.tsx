@@ -1,8 +1,15 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import { ClinicHeader } from "@/components/ClinicHeader";
+import { SiteFooter } from "@/components/SiteFooter";
 
 export const metadata: Metadata = {
-  title: "Tired all the time? — Ajax Harwood Clinic",
+  // Every page's tab/bookmark/search title ends with "· Ajax Harwood Clinic"
+  // per the canonical style guide. Child pages set only their own segment.
+  title: {
+    default: "Tired all the time? · Ajax Harwood Clinic",
+    template: "%s · Ajax Harwood Clinic",
+  },
   description:
     "A calm, structured way to prepare for a conversation with a clinician about fatigue. This tool gathers information; it does not diagnose.",
   robots: { index: false, follow: false }, // pilot: private, not indexed
@@ -20,8 +27,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
-      <body className="min-h-screen antialiased">{children}</body>
+    <html lang="en" className="h-full">
+      <body className="flex min-h-full flex-col antialiased">
+        <ClinicHeader />
+        <div className="flex-1">{children}</div>
+        <SiteFooter />
+      </body>
     </html>
   );
 }
