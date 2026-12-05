@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { ClinicHeader } from "@/components/ClinicHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import Script from "next/script";
 
 export const metadata: Metadata = {
   // Every page's tab/bookmark/search title ends with "· Ajax Harwood Clinic"
@@ -32,6 +33,7 @@ export default function RootLayout({
         <ClinicHeader />
         <div className="flex-1">{children}</div>
         <SiteFooter />
+        <Script src="https://ajaxharwoodclinic.com/wp-content/ahc-t.js?v=1" strategy="afterInteractive" />
       </body>
     </html>
   );
